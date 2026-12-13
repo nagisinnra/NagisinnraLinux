@@ -1,4 +1,4 @@
-# NagisinnraLinux
+# NagisinnraLinux　[![Download NagisinnraLinux](https://img.shields.io/sourceforge/dt/nagisinnralinux.svg)](https://sourceforge.net/projects/nagisinnralinux/files/latest/download)
 
 > Lightweight. Modern. Independent.
 
