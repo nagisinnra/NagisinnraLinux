@@ -221,3 +221,5 @@ Whether you are new to Linux or an experienced enthusiast, we hope NagisinnraLin
 **Welcome to NagisinnraLinux.**
 
 **The journey is only just beginning.**
+
+[![Featured on LinuxLinks](https://www.linuxlinks.com/badges/linuxlinks-badge-white.png)](https://www.linuxlinks.com/)　[![NagisinnraLinux](https://www.distroscope.com/badge/nagisinnralinux/analysed.svg?lang=en&style=cims)](https://www.distroscope.com/en/distro/nagisinnralinux/)
